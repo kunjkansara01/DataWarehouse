@@ -1,0 +1,28 @@
+# OS/File explorer
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs/Temp
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+~$*
+
+# Node/npm/yarn (if ever added)
+node_modules/
+dist/
+build/
+
+# Python (if ever added for tooling)
+__pycache__/
+*.pyc
+
